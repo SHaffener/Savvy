@@ -20,6 +20,10 @@ A user enters or selects a grocery product, compares available prices, identifie
 5) Personalized AI recommendations and AI assistance
 6) Full grocery catalogs throughout many stores
 
+
+---
+## Frontend
+
 ---
 ## Backend
 using opensource backend to host user info
