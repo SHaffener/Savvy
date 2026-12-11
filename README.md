@@ -24,6 +24,7 @@ A user enters or selects a grocery product, compares available prices, identifie
 ---
 ## Frontend
 
+for vesa and hima to leave notes
 ---
 ## Backend
 using opensource backend to host user info
